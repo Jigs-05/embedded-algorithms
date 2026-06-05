@@ -6,11 +6,11 @@ A collection of reusable algorithms for embedded systems, signal processing, and
 
 ### Moving Average Filter
 
-A lightweight moving average filter for smoothing noisy sensor measurements.
+A simple moving average filter used for smoothing noisy sensor measurements.
 
 Applications:
-- Sensor data filtering
-- Signal conditioning
+- IMU data filtering
+- Sensor signal conditioning
 - Telemetry processing
 - Embedded control systems
 
@@ -22,10 +22,9 @@ Applications:
 - FIR Filter
 - Kalman Filter
 
-## Repository Structure
+## Project Structure
 
-```text
-src/        -> Algorithm implementations
-examples/   -> Usage examples
-docs/       -> Documentation
-```
+embedded-algorithms/
+├── src/
+├── examples/
+└── docs/
