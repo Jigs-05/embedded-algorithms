@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "../src/moving_average.h"
+#include "../src/filters/moving_average.h"
 
 int main()
 {
