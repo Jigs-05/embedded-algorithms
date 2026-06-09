@@ -22,9 +22,4 @@ Applications:
 - FIR Filter
 - Kalman Filter
 
-## Project Structure
 
-embedded-algorithms/
-├── src/
-├── examples/
-└── docs/
