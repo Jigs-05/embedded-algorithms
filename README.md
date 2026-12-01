@@ -14,7 +14,7 @@ Applications:
 - Telemetry processing
 - Embedded control systems
 
-## Planned Modules
+## Planned Modules:
 
 - CRC16
 - Ring Buffer
